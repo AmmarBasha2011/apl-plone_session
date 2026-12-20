@@ -1,0 +1,20 @@
+{
+  "name": "plone_session",
+  "package": "plone-session",
+  "version": "1.0.0",
+  "title": "مكتبة plone_session للغة APL",
+  "description": "مكتبة plone_session للغة APL. كلمات عربية للغة APL تلف حزمة plone.",
+  "entry": "plone_session_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "plone-session"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "plone_session"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-plone_session"
+}
