@@ -1,3 +1,5 @@
+Last updated: 2026-12-20
+
 # مكتبة plone_session للغة APL
 
 مكتبة plone_session للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `plone`.
